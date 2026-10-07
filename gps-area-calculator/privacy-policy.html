@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — GPS Area Calculator</title>
+<style>
+:root{ --bg:#ffffff; --fg:#1c2530; --muted:#5c6773; --accent:#2563eb; --line:#e6eaf0; --card:#f7f9fc; }
+@media (prefers-color-scheme:dark){ :root{ --bg:#0f141a; --fg:#e6edf3; --muted:#9aa7b4; --accent:#5b93f5; --line:#242c36; --card:#151b22; } }
+*{ box-sizing:border-box; }
+body{ margin:0; background:var(--bg); color:var(--fg);
+font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+line-height:1.7; font-size:16px; }
+.wrap{ max-width:760px; margin:0 auto; padding:28px 22px 72px; }
+header{ border-bottom:1px solid var(--line); padding-bottom:20px; margin-bottom:8px; }
+h1{ font-size:28px; line-height:1.25; margin:0 0 6px; }
+.eff{ color:var(--muted); font-size:14px; }
+h2{ font-size:20px; margin:34px 0 10px; }
+h3{ font-size:16px; margin:20px 0 6px; }
+p,li{ color:var(--fg); }
+a{ color:var(--accent); text-decoration:none; word-break:break-word; }
+a:hover{ text-decoration:underline; }
+ul{ padding-left:22px; }
+li{ margin:5px 0; }
+.note{ background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 16px; font-size:15px; color:var(--muted); margin:16px 0; }
+footer{ margin-top:44px; padding-top:18px; border-top:1px solid var(--line); color:var(--muted); font-size:14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+<h1>Privacy Policy</h1>
+<div class="eff">GPS Area Calculator · Effective date: 7 October 2026</div>
+</header>
+
+<p>This Privacy Policy explains how <strong>GO PRACHI LABS</strong> (&ldquo;we&rdquo;, &ldquo;us&rdquo;, or &ldquo;our&rdquo;) handles information in connection with the mobile application <strong>GPS Area Calculator</strong> (package name <code>com.goprachilabs.gps.field.areacalculator</code>) (the &ldquo;App&rdquo;). Your privacy matters to us. Please read this policy carefully. By using the App, you agree to the practices described here.</p>
+
+<div class="note">In plain terms: the App measures land area and distance using your phone&rsquo;s GPS, camera and a map. Your plots, routes and readings are stored on your device. They leave your device only if you turn on cloud backup or sync (Pro), or when you share or export something yourself. The App has no ads and no analytics or tracking SDKs. We use Google services for maps, sign-in, cloud storage and purchases, and a public elevation service for terrain data, as described below.</div>
+
+<h2>1. Information we collect and how we use it</h2>
+
+<h3>Location information (precise and approximate)</h3>
+<p>With your permission, the App uses your device&rsquo;s GPS and network-based location to show your position on the map, to record a boundary while you walk it, to guide you to a saved corner (Stake-out), and to show coordinates. While you record a walk, the App runs a foreground service with a visible notification so that recording continues when the screen is off or the App is in the background; location is used in the background only during an active walk recording that you started. If you connect an external Bluetooth GNSS receiver, the App reads position data from it instead of, or alongside, the phone&rsquo;s own location. Your location is processed on your device. Coordinates of your plots are sent to a third-party service only in the situations described in Section 3 (maps, elevation and, if you use it, cloud sync). We do not collect your location on our own servers.</p>
+
+<h3>Camera</h3>
+<p>With your permission, the App uses the camera for AR Measure (which uses Google ARCore) and for the camera view in Stake-out. The camera preview is processed on your device in real time. The App does not upload your camera feed. If you save an AR measurement snapshot, it is stored on your device.</p>
+
+<h3>Photos and PDFs you choose</h3>
+<p>If you use Trace from a photo or PDF, you pick an image or PDF with the system picker. The App reads only the file you choose, on your device, to let you trace a boundary over it. The file is not uploaded.</p>
+
+<h3>Nearby devices (Bluetooth)</h3>
+<p>If you connect an external GNSS receiver, the App needs the Bluetooth (nearby devices) permission to list your paired devices and connect to the one you select. It is used only for that purpose.</p>
+
+<h3>Your plots and measurements</h3>
+<p>Saved plots (names, tags, notes, folders, corner coordinates, map annotations and snapshots), distance routes and AR readings are stored locally on your device.</p>
+
+<h3>Account, cloud backup and sync (optional, Pro)</h3>
+<p>If you choose to use cloud backup or sync, you sign in with your Google account. We receive your Google account identifier and email address through Firebase Authentication. The App then stores your saved plots (including names, tags, notes, folders, corner coordinates and map annotations), and, for backups, your routes and AR readings, in Google Cloud Firestore under your account, so you can restore them or sync them between your devices. Only you, signed in to the same account, can read this data under our security rules. Map snapshot images are not uploaded. Cloud features are optional and off until you sign in.</p>
+
+<h3>Purchases</h3>
+<p>If you buy the optional one-time &ldquo;Pro&rdquo; upgrade, the transaction is processed by Google Play Billing. We receive confirmation that a purchase was made so we can unlock Pro features and restore them for you. We never see or store your payment card or billing details.</p>
+
+<h3>Crash reports</h3>
+<p>If the App crashes, it saves a short report on your device (app version, device model, Android version and the error trace). The next time you open the App it offers to email that report to us. Nothing is sent unless you choose to send it, and the report does not include your plots, names or locations.</p>
+
+<h3>Notifications</h3>
+<p>The App shows an ongoing notification while a walk is being recorded. We do not send marketing or push notifications.</p>
+
+<h3>Information you choose to provide</h3>
+<p>If you email us for support or feedback, we receive your email address and message and use them only to respond to you.</p>
+
+<h2>2. Sensors</h2>
+<p>The App reads motion and orientation sensors (such as the compass/magnetometer and accelerometer) to show direction in Stake-out and AR views. This sensor data is used on your device in real time and is not personal information about you.</p>
+
+<h2>3. Third-party services</h2>
+<p>The App relies on the following third-party services, each governed by its own privacy policy:</p>
+<ul>
+<li>Google Play Services (location) &mdash; <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
+<li>Google Maps Platform (map display) &mdash; <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
+<li>Google ARCore (AR Measure) &mdash; <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
+<li>Google Play Billing (purchases) &mdash; <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
+<li>Firebase Authentication, Google Sign-In and Cloud Firestore (optional cloud backup and sync) &mdash; <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></li>
+<li>Open-Meteo (elevation data) &mdash; when you use Terrain, Contours or Slope features, the App sends the coordinates of sample points on your plot to Open-Meteo to receive elevations &mdash; <a href="https://open-meteo.com/en/terms">open-meteo.com/en/terms</a></li>
+</ul>
+
+<h2>4. Sharing and exporting</h2>
+<p>When you export or share a plot (PDF report, KML, GPX, GeoJSON, a plot file or an HTML page), the file is created on your device and handed to the app you choose, such as email or a messenger. Once shared, the file is under the control of the recipient and that app. If you add your business name, logo or a QR code to reports (Pro), they appear in the files you create.</p>
+
+<h2>5. How we share information</h2>
+<p>We do not sell your personal information, and the App does not include advertising. Information is shared only with the service providers listed in Section 3 so they can perform their functions, and where required by law, legal process, or to protect the rights, safety or property of our users, the public or us.</p>
+
+<h2>6. Data retention and deletion</h2>
+<p>Plots, routes, readings and settings stay on your device until you delete them, use <strong>Settings &rarr; Delete my data</strong>, or uninstall the App. Data you have backed up or synced to the cloud stays in your account until you ask us to delete it. You can request deletion at any time &mdash; see <a href="./delete-data.html">Delete Your Data</a> for the exact steps.</p>
+
+<h2>7. Security</h2>
+<p>We take reasonable technical and organizational measures to protect information, including keeping cloud data in your own account protected by security rules and encrypted in transit. However, no app, transmission or storage system is completely secure, and we cannot guarantee absolute security.</p>
+
+<h2>8. Children&rsquo;s privacy</h2>
+<p>The App is not directed to children under 13 (or the minimum age required in your country), and we do not knowingly collect personal information from them. If you believe a child has provided us information, please contact us and we will delete it.</p>
+
+<h2>9. Your rights</h2>
+<p>Depending on where you live (for example, the EEA/UK under GDPR, or California under the CCPA/CPRA), you may have rights to access, correct, delete or restrict the use of your personal information, and to object to certain processing. You can exercise device-level controls at any time by revoking the App&rsquo;s location, camera, Bluetooth or notification permissions in your device settings, and by signing out of cloud backup. To make a privacy request, contact us using the details below.</p>
+
+<h2>10. International users</h2>
+<p>The App and the third-party services it uses may process information in countries other than your own, where data-protection laws may differ. By using the App you consent to such processing consistent with this policy.</p>
+
+<h2>11. Changes to this Privacy Policy</h2>
+<p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with a revised effective date, so please review it periodically. Continued use of the App after changes take effect means you accept the updated policy.</p>
+
+<h2>12. Contact us</h2>
+<p>If you have questions, requests or feedback about this Privacy Policy or your information, contact us at:<br>
+<a href="mailto:goprachilabs@gmail.com">goprachilabs@gmail.com</a></p>
+
+<footer>&copy; 2026 GO PRACHI LABS. All rights reserved.</footer>
+
+</div>
+</body>
+</html>
