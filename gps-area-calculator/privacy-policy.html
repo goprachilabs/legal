@@ -31,17 +31,17 @@ footer{ margin-top:44px; padding-top:18px; border-top:1px solid var(--line); col
 
 <header>
 <h1>Privacy Policy</h1>
-<div class="eff">GPS Field Area Calculator · Effective date: 27 November 2026</div>
+<div class="eff">GPS Field Area Calculator · Effective date: 28 November 2026</div>
 </header>
 
 <p>This Privacy Policy explains how <strong>GO PRACHI LABS</strong> (&ldquo;we&rdquo;, &ldquo;us&rdquo;, or &ldquo;our&rdquo;) handles information in connection with the mobile application <strong>GPS Field Area Calculator</strong> (package name <code>com.goprachilabs.gps.field.areacalculator</code>) (the &ldquo;App&rdquo;). Your privacy matters to us. Please read this policy carefully. By using the App, you agree to the practices described here.</p>
 
-<div class="note">In plain terms: the App measures land area and distance using your phone&rsquo;s GPS, camera and a map. Your plots, routes and readings are stored on your device. They leave your device only if you turn on cloud backup or sync (Pro), or when you share or export something yourself. Unless you have Pro, the App shows ads served by Google AdMob. We use Google services for maps, ads, sign-in, cloud storage and purchases, and a public elevation service for terrain data, as described below.</div>
+<div class="note">In plain terms: the App measures land area and distance using your phone&rsquo;s GPS, camera and a map. Your plots, routes and readings are stored on your device. They leave your device only when you share or export something yourself. Unless you have Pro, the App shows ads served by Google AdMob. We use Google services for maps, ads, app analytics, crash reporting and purchases, and a public elevation service for terrain data, as described below.</div>
 
 <h2>1. Information we collect and how we use it</h2>
 
 <h3>Location information (precise and approximate)</h3>
-<p>With your permission, the App uses your device&rsquo;s GPS and network-based location to show your position on the map, to record a boundary while you walk it, to guide you to a saved corner (Stake-out), and to show coordinates. While you record a walk, the App runs a foreground service with a visible notification so that recording continues when the screen is off or the App is in the background; location is used in the background only during an active walk recording that you started. Your location is processed on your device. Coordinates of your plots are sent to a third-party service only in the situations described in Section 3 (maps, elevation and, if you use it, cloud sync). We do not collect your location on our own servers.</p>
+<p>With your permission, the App uses your device&rsquo;s GPS and network-based location to show your position on the map, to record a boundary while you walk it, to guide you to a saved corner (Stake-out), and to show coordinates. While you record a walk, the App runs a foreground service with a visible notification so that recording continues when the screen is off or the App is in the background; location is used in the background only during an active walk recording that you started. Your location is processed on your device. Coordinates of your plots are sent to a third-party service only in the situations described in Section 3 (maps and elevation). We do not collect your location on our own servers.</p>
 
 <h3>Camera</h3>
 <p>With your permission, the App uses the camera for AR Measure (which uses Google ARCore) and for the camera view in Stake-out. The camera preview is processed on your device in real time. The App does not upload your camera feed. If you save an AR measurement snapshot, it is stored on your device.</p>
@@ -49,8 +49,8 @@ footer{ margin-top:44px; padding-top:18px; border-top:1px solid var(--line); col
 <h3>Your plots and measurements</h3>
 <p>Saved plots (names, tags, notes, folders, corner coordinates, map annotations and snapshots), distance routes and AR readings are stored locally on your device.</p>
 
-<h3>Account, cloud backup and sync (optional, Pro)</h3>
-<p>If you choose to use cloud backup or sync, you sign in with your Google account. We receive your Google account identifier and email address through Firebase Authentication. The App then stores your saved plots (including names, tags, notes, folders, corner coordinates and map annotations), and, for backups, your routes and AR readings, in Google Cloud Firestore under your account, so you can restore them or sync them between your devices. Only you, signed in to the same account, can read this data under our security rules. Map snapshot images are not uploaded. Cloud features are optional and off until you sign in.</p>
+<h3>Usage analytics</h3>
+<p>The App uses Google Analytics for Firebase to understand how it is used, so we can improve it. It records events such as the App being opened, which tool you open, whether a plot was saved or exported, and whether onboarding was completed, together with an app-instance identifier, device model, Android version, app version, language and approximate country. It does not record your plot names, notes, corner coordinates or precise location. The App has no accounts and no sign-in.</p>
 
 <h3>Advertising information</h3>
 <p>Unless you have Pro, the App shows ads through Google AdMob: banner ads on several screens, an occasional full-screen (interstitial) ad when you open a tool from the home screen, and native ads in the saved-areas list and on the exit screen. AdMob may access your device&rsquo;s advertising identifier and related data to serve and measure ads, including personalized ads where permitted. Where required (for example in the EEA and UK), the App asks for your consent before showing personalized ads. See Section 4A for your ad choices.</p>
@@ -59,7 +59,7 @@ footer{ margin-top:44px; padding-top:18px; border-top:1px solid var(--line); col
 <p>If you buy the optional one-time &ldquo;Pro&rdquo; upgrade, the transaction is processed by Google Play Billing. We receive confirmation that a purchase was made so we can unlock Pro features and restore them for you. We never see or store your payment card or billing details.</p>
 
 <h3>Crash reports</h3>
-<p>If the App crashes, it saves a short report on your device (app version, device model, Android version and the error trace). The next time you open the App it offers to email that report to us. Nothing is sent unless you choose to send it, and the report does not include your plots, names or locations.</p>
+<p>If the App crashes, Firebase Crashlytics automatically sends us a crash report: the error trace, app version, device model, Android version, device state at the time (such as free memory), an installation identifier and whether Pro is active. The App also keeps a copy on your device and offers to email it to us, which happens only if you choose to send it. Crash reports do not include your plots, names or locations.</p>
 
 <h3>Notifications</h3>
 <p>On Android 13 and later, the App asks for permission to show notifications before you start a walk recording, because the ongoing notification is what keeps the recording running and lets you return to it. The App shows that notification only while a walk is being recorded. We do not send marketing or push notifications.</p>
@@ -78,7 +78,7 @@ footer{ margin-top:44px; padding-top:18px; border-top:1px solid var(--line); col
 <li>Google ARCore (AR Measure) &mdash; <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
 <li>Google AdMob (advertising) &mdash; <a href="https://support.google.com/admob/answer/6128543">support.google.com/admob/answer/6128543</a></li>
 <li>Google Play Billing (purchases) &mdash; <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
-<li>Firebase Authentication, Google Sign-In and Cloud Firestore (optional cloud backup and sync) &mdash; <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></li>
+<li>Google Analytics for Firebase and Firebase Crashlytics (usage analytics and crash reports) &mdash; <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></li>
 <li>Open-Meteo (elevation data) &mdash; when you use Terrain, Contours or Slope features, the App sends the coordinates of sample points on your plot to Open-Meteo to receive elevations &mdash; <a href="https://open-meteo.com/en/terms">open-meteo.com/en/terms</a></li>
 </ul>
 
@@ -92,16 +92,16 @@ footer{ margin-top:44px; padding-top:18px; border-top:1px solid var(--line); col
 <p>We do not sell your personal information. Information is shared only with the service providers listed in Section 3 so they can perform their functions, and where required by law, legal process, or to protect the rights, safety or property of our users, the public or us.</p>
 
 <h2>6. Data retention and deletion</h2>
-<p>Plots, routes, readings and settings stay on your device until you delete them, use <strong>Settings &rarr; Delete my data</strong>, or uninstall the App. Data you have backed up or synced to the cloud stays in your account until you ask us to delete it. You can request deletion at any time &mdash; see <a href="./delete-data.html">Delete Your Data</a> for the exact steps.</p>
+<p>Plots, routes, readings and settings stay on your device until you delete them, use <strong>Settings &rarr; Delete my data</strong>, or uninstall the App. Analytics data and crash reports are kept by Firebase for a limited period (crash reports for 90 days) and are not linked to your name or email. You can ask us to delete data at any time &mdash; see <a href="./delete-data.html">Delete Your Data</a> for the exact steps.</p>
 
 <h2>7. Security</h2>
-<p>We take reasonable technical and organizational measures to protect information, including keeping cloud data in your own account protected by security rules and encrypted in transit. However, no app, transmission or storage system is completely secure, and we cannot guarantee absolute security.</p>
+<p>We take reasonable technical and organizational measures to protect information, including sending analytics and crash data only over encrypted connections. However, no app, transmission or storage system is completely secure, and we cannot guarantee absolute security.</p>
 
 <h2>8. Children&rsquo;s privacy</h2>
 <p>The App is not directed to children under 13 (or the minimum age required in your country), and we do not knowingly collect personal information from them. If you believe a child has provided us information, please contact us and we will delete it.</p>
 
 <h2>9. Your rights</h2>
-<p>Depending on where you live (for example, the EEA/UK under GDPR, or California under the CCPA/CPRA), you may have rights to access, correct, delete or restrict the use of your personal information, and to object to certain processing. You can exercise device-level controls at any time by revoking the App&rsquo;s location, camera or notification permissions in your device settings, and by signing out of cloud backup. To make a privacy request, contact us using the details below.</p>
+<p>Depending on where you live (for example, the EEA/UK under GDPR, or California under the CCPA/CPRA), you may have rights to access, correct, delete or restrict the use of your personal information, and to object to certain processing. You can exercise device-level controls at any time by revoking the App&rsquo;s location, camera or notification permissions in your device settings, and by resetting or deleting your advertising ID. To make a privacy request, contact us using the details below.</p>
 
 <h2>10. International users</h2>
 <p>The App and the third-party services it uses may process information in countries other than your own, where data-protection laws may differ. By using the App you consent to such processing consistent with this policy.</p>
